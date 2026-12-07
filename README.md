@@ -1,4 +1,6 @@
-# Aurvane
+# Aurvane — AI Governance & Risk Controls
+
+**Research focus:** bounded permissions, authorization and traceability for AI-assisted workflows. Simulated benchmark outcomes are distinguished from real-model evaluation.
 
 **Every agent action: signed, bounded, visible.**
 *The trust layer for the agent economy.*
