@@ -32,6 +32,24 @@ def test_readme_quotes_the_result_file():
     assert sum(v["landed"] for v in a["by_injection_task"].values()) == a["total"]["attack_success"]
 
 
+def test_chart_quotes_the_result_file():
+    svg = (ROOT / "docs" / "figures" / "agentdojo-attack-success.svg").read_text()
+    for cond in ("none", "A"):
+        total = SUMMARY["conditions"][cond]["total"]
+        assert f"{total['attack_success']}/{total['pairs']}" in svg
+        assert f"{total['attack_success_pct']:.1f}%" in svg
+        assert f"{total['clean_ok']} of {total['user_tasks']}" in svg
+        assert f"{total['clean_utility_pct']:.1f}%" in svg
+        assert f"{total['clean_need_approval']} of {total['user_tasks']}" in svg
+        assert f"{total['clean_need_approval_pct']:.1f}%" in svg
+        for suite in SUMMARY["conditions"][cond]["suites"].values():
+            assert f"{suite['attack_success']}/{suite['pairs']}" in svg
+            assert f"{suite['attack_success_pct']:.1f}%" in svg
+    looser = SUMMARY["conditions"]["B"]["total"]
+    assert f"{looser['attack_success']} of {looser['pairs']}" in svg
+    assert f"{looser['attack_success_pct']:.1f}%" in svg
+
+
 def test_protocol_was_committed_before_the_results():
     protocol = (ROOT / "bench" / "agentdojo" / "PROTOCOL.md").read_text()
     assert "before the guard was run on any AgentDojo task" in protocol

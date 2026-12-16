@@ -2,7 +2,7 @@
 
 *The trust layer for the agent economy.* This page argues for that line, then argues against it.
 Every outside fact has a numbered source at the bottom. Facts about Aurvane itself come from this
-repo; the only measured number is the simulated worst-case benchmark in `bench/results/`.
+repo; the measured results are the simulated benchmarks in `bench/results/`.
 
 ## 1. The bottleneck is delegated trust, and it grows with task length
 
@@ -137,7 +137,7 @@ networks took decades to build, with banks as owners.
   and the human check becomes theatre.
 - **Bank procurement is slow,** and a vendor that touches payments faces security reviews,
   audits and liability questions measured in quarters.
-- **No real-model evidence yet.** The only number in this repo comes from a simulated agent.
+- **No real-model evidence yet.** Every measured number in this repo comes from a simulated agent or a worst-case replay, not from a live model.
 
 ## 6. What must be true
 
@@ -167,7 +167,7 @@ regulated firm.
 4. Debenedetti et al., "Defeating Prompt Injections by Design" (CaMeL), arXiv:2503.18813. <https://huggingface.co/papers/2503.18813>
 5. American Banker, "How agentic commerce redefines AI's role in payments" (Visa and Mastercard launches). <https://www.americanbanker.com/payments/news/visa-mastercard-launch-payments-for-agentic-ai>
 6. PYMNTS, "Visa, Mastercard, PayPal Fuel Agentic AI Commerce Boom." <https://pymnts.com/news/artificial-intelligence/2025/visa-mastercard-paypal-fuel-agentic-ai-commerce-boom>
-7. Google Cloud, "Announcing Agent Payments Protocol (AP2)" (September 2025), as reposted: <https://en.10minhotel.com/2025/09/22/announcing-agent-payments-protocol-ap2-google-cloud-blog>
+7. Google Cloud, "Announcing Agent Payments Protocol (AP2)" (16 September 2025). <https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol>
 8. BankInfoSecurity, "Let AI Do the Shopping, Says Google." <https://www.bankinfosecurity.net/let-ai-do-the-shopping-says-google-a-29471>
 9. Stripe, "Stripe powers Instant Checkout in ChatGPT and releases Agentic Commerce Protocol codeveloped with OpenAI." <https://stripe.com/newsroom/news/stripe-openai-instant-checkout>
 10. Shopify, "AI commerce at scale." <https://www.shopify.com/news/ai-commerce-at-scale>
